@@ -1,0 +1,9 @@
+.vs/
+x64/
+Debug/
+Release/
+vcpkg_installed/
+data/state.json
+server.log
+*.user
+server
